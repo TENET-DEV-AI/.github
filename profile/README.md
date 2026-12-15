@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/7cc03d20-1175-4f22-83a0-191958ae41a4" alt="TENET AI Dev" width="96"/>
+<img src="https://github.com/user-attachments/assets/a9871f83-0eb4-4128-af8d-b952328e8c3e" alt="TENET AI Dev" width="96"/>
 
 # TENET AI Dev
 
